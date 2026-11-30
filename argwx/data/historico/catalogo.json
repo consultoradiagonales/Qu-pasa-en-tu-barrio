@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:58:33Z",
+ "generated_at": "2026-11-30T11:45:42Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -8,10 +8,10 @@
    ],
    "descripcion": "Lluvia diaria observada por el reanálisis ERA5 en un punto por sección electoral, desde 1981.",
    "fuente": "ERA5 · Copernicus Climate Change Service / ECMWF, vía Open-Meteo (CC BY 4.0)",
-   "registros": 16793,
+   "registros": 16794,
    "desde": "1980-12-01",
-   "hasta": "2026-11-22",
-   "bytes": 749379
+   "hasta": "2026-11-23",
+   "bytes": 749423
   },
   {
    "tabla": "verificacion_modelos.csv",
@@ -20,10 +20,10 @@
    ],
    "descripcion": "Lluvia diaria pronosticada por cada modelo con 1, 2 y 3 días de anticipación, y la observada (ERA5).",
    "fuente": "Corridas anteriores de los modelos vía Open-Meteo (CC BY 4.0); observación ERA5",
-   "registros": 10200,
+   "registros": 10224,
    "desde": "2025-09-30",
-   "hasta": "2026-11-28",
-   "bytes": 661584
+   "hasta": "2026-11-29",
+   "bytes": 663141
   },
   {
    "tabla": "alertas_smn.csv",
@@ -44,10 +44,10 @@
    ],
    "descripcion": "Datos horarios de las estaciones del SMN en la provincia y CABA: temperatura, humedad, presión y viento (el SMN no publica la lluvia en este archivo).",
    "fuente": "Servicio Meteorológico Nacional, datos abiertos",
-   "registros": 10708,
+   "registros": 11109,
    "desde": "2026-11-03",
-   "hasta": "2026-11-28",
-   "bytes": 614082
+   "hasta": "2026-11-29",
+   "bytes": 637007
   },
   {
    "tabla": "pronosticos_condi_*.csv",
@@ -69,10 +69,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 11175,
+   "registros": 11361,
    "desde": "2026-10-05",
    "hasta": "2026-11-30",
-   "bytes": 1014617
+   "bytes": 1033222
   },
   {
    "tabla": "climatologia_lluvia.json",
