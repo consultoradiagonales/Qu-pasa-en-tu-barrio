@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:16:22Z",
+ "generated_at": "2026-12-03T18:20:03Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -8,10 +8,10 @@
    ],
    "descripcion": "Lluvia diaria observada por el reanálisis ERA5 en un punto por sección electoral, desde 1981.",
    "fuente": "ERA5 · Copernicus Climate Change Service / ECMWF, vía Open-Meteo (CC BY 4.0)",
-   "registros": 16796,
+   "registros": 16797,
    "desde": "1980-12-01",
-   "hasta": "2026-11-25",
-   "bytes": 749511
+   "hasta": "2026-11-26",
+   "bytes": 749555
   },
   {
    "tabla": "verificacion_modelos.csv",
@@ -20,10 +20,10 @@
    ],
    "descripcion": "Lluvia diaria pronosticada por cada modelo con 1, 2 y 3 días de anticipación, y la observada (ERA5).",
    "fuente": "Corridas anteriores de los modelos vía Open-Meteo (CC BY 4.0); observación ERA5",
-   "registros": 10272,
+   "registros": 10296,
    "desde": "2025-09-30",
-   "hasta": "2026-12-01",
-   "bytes": 666317
+   "hasta": "2026-12-02",
+   "bytes": 667875
   },
   {
    "tabla": "alertas_smn.csv",
@@ -45,10 +45,10 @@
    ],
    "descripcion": "Datos horarios de las estaciones del SMN en la provincia y CABA: temperatura, humedad, presión y viento (el SMN no publica la lluvia en este archivo).",
    "fuente": "Servicio Meteorológico Nacional, datos abiertos",
-   "registros": 11920,
+   "registros": 12325,
    "desde": "2026-11-03",
-   "hasta": "2026-12-01",
-   "bytes": 683513
+   "hasta": "2026-12-02",
+   "bytes": 707011
   },
   {
    "tabla": "pronosticos_condi_*.csv",
@@ -58,10 +58,10 @@
    ],
    "descripcion": "Lo que pronosticó ConDi para cada partido, una vez por día, para verificarlo después.",
    "fuente": "ConDi · ARGWX (consenso de 9 modelos)",
-   "registros": 10935,
+   "registros": 11340,
    "desde": "2026-11-04",
-   "hasta": "2026-12-02",
-   "bytes": 879194
+   "hasta": "2026-12-03",
+   "bytes": 911838
   },
   {
    "tabla": "rios_observados_*.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 12209,
+   "registros": 12697,
    "desde": "2026-10-05",
-   "hasta": "2026-12-02",
-   "bytes": 1114005
+   "hasta": "2026-12-03",
+   "bytes": 1157645
   },
   {
    "tabla": "climatologia_lluvia.json",
