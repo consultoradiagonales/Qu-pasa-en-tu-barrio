@@ -1315,3 +1315,9 @@ visto,desde,hasta,fenomeno,nivel,titulo,provincias,partidos_pba
 2026-12-02T16:14:50Z,2026-12-02T18:46:43Z,2026-12-02T17:59:59Z,viento,YELLOW,Viento,Córdoba|San Luis,
 2026-12-02T16:14:50Z,2026-12-02T18:46:43Z,2026-12-02T17:59:59Z,viento,YELLOW,Viento,Catamarca|Córdoba,
 2026-12-02T16:14:50Z,2026-12-02T18:46:43Z,2026-12-02T17:59:59Z,viento,YELLOW,Viento,Buenos Aires|Santa Fe,Arrecifes|Capitán Sarmiento|Carmen de Areco|Chacabuco|Colón|General Arenales|General Pinto|Junín|Leandro N. Alem|Lincoln|Pergamino|Rojas|Salto
+2026-12-04T09:51:34Z,2026-12-02T23:53:00Z,2026-12-03T23:53:00Z,calor,YELLOW,ALERTA AMARILLA POR TEMPERATURAS EXTREMAS CALOR,Chubut|Santa Cruz,
+2026-12-04T09:51:34Z,2026-12-03T12:06:13Z,2026-12-03T17:59:59Z,lluvia,YELLOW,Lluvias,Jujuy,
+2026-12-04T09:51:34Z,2026-12-03T12:06:13Z,2026-12-03T23:59:59Z,lluvia,YELLOW,Lluvias,Tierra del Fuego,
+2026-12-04T09:51:34Z,2026-12-05T18:00:00Z,2026-12-05T23:59:59Z,tormenta,YELLOW,Tormentas,La Pampa|Neuquén|Río Negro,
+2026-12-04T09:51:34Z,2026-12-05T18:00:00Z,2026-12-05T23:59:59Z,tormenta,YELLOW,Tormentas,La Pampa,
+2026-12-04T09:51:34Z,2026-12-04T18:00:00Z,2026-12-04T23:59:59Z,viento,YELLOW,Viento,Tierra del Fuego,
