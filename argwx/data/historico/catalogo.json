@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:40:35Z",
+ "generated_at": "2026-12-08T02:11:27Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -58,10 +58,10 @@
    ],
    "descripcion": "Lo que pronosticó ConDi para cada partido, una vez por día, para verificarlo después.",
    "fuente": "ConDi · ARGWX (consenso de 9 modelos)",
-   "registros": 12960,
+   "registros": 13365,
    "desde": "2026-11-04",
-   "hasta": "2026-12-07",
-   "bytes": 1043332
+   "hasta": "2026-12-08",
+   "bytes": 1076259
   },
   {
    "tabla": "rios_observados_*.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 15544,
+   "registros": 15965,
    "desde": "2026-10-05",
-   "hasta": "2026-12-07",
-   "bytes": 1417574
+   "hasta": "2026-12-08",
+   "bytes": 1455569
   },
   {
    "tabla": "climatologia_lluvia.json",
