@@ -4351,11 +4351,394 @@ fecha,estacion,rio,altura_m,alerta_m,evacuacion_m,red
 2026-12-08T00:59,San Fernando,LUJAN,2.42,3,3.5,escalas Prefectura Nacional
 2026-12-08T01:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.81,,,red INA Delta y AMBA
 2026-12-08T01:00,Buenos Aires,RIODELAPLATA,2.31,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T01:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,2.06,2,2.2,RHN - SAT
 2026-12-08T01:00,San Fernando,LUJAN,2.42,3,3.5,escalas Prefectura Nacional
 2026-12-08T01:08,San Fernando,LUJAN,2.39,3,3.5,escalas Prefectura Nacional
 2026-12-08T01:10,Buenos Aires,RIODELAPLATA,2.23,3.3,3.9,escalas Prefectura Nacional
 2026-12-08T01:10,San Fernando,LUJAN,2.38,3,3.5,escalas Prefectura Nacional
+2026-12-08T01:15,Buenos Aires,RIODELAPLATA,2.25,3.3,3.9,escalas Prefectura Nacional
 2026-12-08T01:15,San Fernando,LUJAN,2.37,3,3.5,escalas Prefectura Nacional
 2026-12-08T01:19,San Fernando,LUJAN,2.35,3,3.5,escalas Prefectura Nacional
+2026-12-08T01:25,Buenos Aires,RIODELAPLATA,2.19,3.3,3.9,escalas Prefectura Nacional
 2026-12-08T01:29,San Fernando,LUJAN,2.32,3,3.5,escalas Prefectura Nacional
+2026-12-08T01:30,Buenos Aires,RIODELAPLATA,2.2,3.3,3.9,escalas Prefectura Nacional
 2026-12-08T01:30,San Fernando,LUJAN,2.32,3,3.5,escalas Prefectura Nacional
+2026-12-08T01:40,Buenos Aires,RIODELAPLATA,2.16,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T01:45,Arroyo Carapachay,Arroyo Carapachay,3.0,,,red INA Delta y AMBA
+2026-12-08T01:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.16,,,red INA Delta y AMBA
+2026-12-08T01:45,Buenos Aires,RIODELAPLATA,2.17,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T01:45,Canal Seoane,Canal Seoane,3.18,,,red INA Delta y AMBA
+2026-12-08T01:45,INTA Delta,Paraná de las Palmas,2.93,,,red INA Delta y AMBA
+2026-12-08T01:55,Buenos Aires,RIODELAPLATA,2.15,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:00,Buenos Aires,RIODELAPLATA,2.13,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,2.08,2,2.2,RHN - SAT
+2026-12-08T02:08,San Fernando,LUJAN,2.23,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:09,San Fernando,LUJAN,2.22,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:10,Buenos Aires,RIODELAPLATA,2.12,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:15,Buenos Aires,RIODELAPLATA,2.11,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:15,San Fernando,LUJAN,2.21,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:19,San Fernando,LUJAN,2.2,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:25,Buenos Aires,RIODELAPLATA,2.08,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:29,San Fernando,LUJAN,2.19,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:30,Buenos Aires,RIODELAPLATA,2.06,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:30,San Fernando,LUJAN,2.19,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:38,San Fernando,LUJAN,2.18,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:39,San Fernando,LUJAN,2.17,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:40,Buenos Aires,RIODELAPLATA,2.07,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:45,Arroyo Carapachay,Arroyo Carapachay,3.03,,,red INA Delta y AMBA
+2026-12-08T02:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.17,,,red INA Delta y AMBA
+2026-12-08T02:45,Buenos Aires,RIODELAPLATA,2.07,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:45,Canal Seoane,Canal Seoane,3.16,,,red INA Delta y AMBA
+2026-12-08T02:45,INTA Delta,Paraná de las Palmas,2.84,,,red INA Delta y AMBA
+2026-12-08T02:45,San Fernando,LUJAN,2.17,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:50,San Fernando,LUJAN,2.16,3,3.5,escalas Prefectura Nacional
+2026-12-08T02:55,Buenos Aires,RIODELAPLATA,2.07,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T02:59,San Fernando,LUJAN,2.15,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:00,Buenos Aires,RIODELAPLATA,2.06,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,2.04,2,2.2,RHN - SAT
+2026-12-08T03:00,San Fernando,LUJAN,2.15,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.8,,,red INA Delta y AMBA
+2026-12-08T03:08,San Fernando,LUJAN,2.14,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:10,San Fernando,LUJAN,2.14,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:15,Buenos Aires,RIODELAPLATA,2.01,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:15,San Fernando,LUJAN,2.13,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:30,Buenos Aires,RIODELAPLATA,1.98,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:30,San Fernando,LUJAN,2.12,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:40,Buenos Aires,RIODELAPLATA,1.97,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:45,Arroyo Carapachay,Arroyo Carapachay,3.04,,,red INA Delta y AMBA
+2026-12-08T03:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.17,,,red INA Delta y AMBA
+2026-12-08T03:45,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:45,Canal Seoane,Canal Seoane,3.11,,,red INA Delta y AMBA
+2026-12-08T03:45,INTA Delta,Paraná de las Palmas,2.73,,,red INA Delta y AMBA
+2026-12-08T03:45,San Fernando,LUJAN,2.09,3,3.5,escalas Prefectura Nacional
+2026-12-08T03:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T03:55,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T03:59,San Fernando,LUJAN,2.06,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:00,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.96,2,2.2,RHN - SAT
+2026-12-08T04:00,San Fernando,LUJAN,2.06,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:08,San Fernando,LUJAN,2.04,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:10,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:10,San Fernando,LUJAN,2.04,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:15,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:15,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:20,San Fernando,LUJAN,2.01,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:25,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:29,San Fernando,LUJAN,1.99,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:30,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:30,San Fernando,LUJAN,1.99,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:38,San Fernando,LUJAN,1.97,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:40,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:40,San Fernando,LUJAN,1.97,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:45,Arroyo Carapachay,Arroyo Carapachay,3.04,,,red INA Delta y AMBA
+2026-12-08T04:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.16,,,red INA Delta y AMBA
+2026-12-08T04:45,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:45,Canal Seoane,Canal Seoane,3.06,,,red INA Delta y AMBA
+2026-12-08T04:45,INTA Delta,Paraná de las Palmas,2.66,,,red INA Delta y AMBA
+2026-12-08T04:45,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:50,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T04:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T04:55,Buenos Aires,RIODELAPLATA,1.92,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T04:59,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T05:00,Buenos Aires,RIODELAPLATA,1.95,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.92,2,2.2,RHN - SAT
+2026-12-08T05:00,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:08,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T05:10,Buenos Aires,RIODELAPLATA,1.95,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:10,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T05:15,Buenos Aires,RIODELAPLATA,1.95,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:15,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:20,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2026-12-08T05:25,Buenos Aires,RIODELAPLATA,1.92,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:29,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:30,Buenos Aires,RIODELAPLATA,2.0,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:30,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:38,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:40,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:40,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:45,Arroyo Carapachay,Arroyo Carapachay,3.03,,,red INA Delta y AMBA
+2026-12-08T05:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.16,,,red INA Delta y AMBA
+2026-12-08T05:45,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:45,Canal Seoane,Canal Seoane,3.01,,,red INA Delta y AMBA
+2026-12-08T05:45,INTA Delta,Paraná de las Palmas,2.59,,,red INA Delta y AMBA
+2026-12-08T05:45,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:49,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T05:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T05:55,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T05:59,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:00,Buenos Aires,RIODELAPLATA,1.92,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.88,2,2.2,RHN - SAT
+2026-12-08T06:00,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:08,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:10,Buenos Aires,RIODELAPLATA,1.95,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:10,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:15,Buenos Aires,RIODELAPLATA,1.96,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:15,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:20,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:25,Buenos Aires,RIODELAPLATA,1.98,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:29,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:30,Buenos Aires,RIODELAPLATA,1.97,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:30,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:38,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:40,Buenos Aires,RIODELAPLATA,2.02,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:40,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:45,Arroyo Carapachay,Arroyo Carapachay,3.01,,,red INA Delta y AMBA
+2026-12-08T06:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.15,,,red INA Delta y AMBA
+2026-12-08T06:45,Buenos Aires,RIODELAPLATA,1.97,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:45,Canal Seoane,Canal Seoane,2.98,,,red INA Delta y AMBA
+2026-12-08T06:45,INTA Delta,Paraná de las Palmas,2.54,,,red INA Delta y AMBA
+2026-12-08T06:45,San Fernando,LUJAN,1.94,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:50,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T06:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T06:55,Buenos Aires,RIODELAPLATA,2.06,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T06:59,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:00,Buenos Aires,RIODELAPLATA,2.05,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.83,2,2.2,RHN - SAT
+2026-12-08T07:00,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:08,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:09,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:10,Buenos Aires,RIODELAPLATA,2.08,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:15,Buenos Aires,RIODELAPLATA,2.08,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:15,San Fernando,LUJAN,1.96,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:19,San Fernando,LUJAN,1.97,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:20,Buenos Aires,RIODELAPLATA,2.11,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:29,San Fernando,LUJAN,2.0,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:30,Buenos Aires,RIODELAPLATA,2.08,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:30,San Fernando,LUJAN,2.0,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:38,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:39,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:45,Arroyo Carapachay,Arroyo Carapachay,2.98,,,red INA Delta y AMBA
+2026-12-08T07:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.14,,,red INA Delta y AMBA
+2026-12-08T07:45,Buenos Aires,RIODELAPLATA,2.1,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:45,Canal Seoane,Canal Seoane,2.96,,,red INA Delta y AMBA
+2026-12-08T07:45,INTA Delta,Paraná de las Palmas,2.51,,,red INA Delta y AMBA
+2026-12-08T07:45,San Fernando,LUJAN,2.05,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:49,San Fernando,LUJAN,2.07,3,3.5,escalas Prefectura Nacional
+2026-12-08T07:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T07:55,Buenos Aires,RIODELAPLATA,2.11,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T07:59,San Fernando,LUJAN,2.09,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:00,Buenos Aires,RIODELAPLATA,2.08,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.82,2,2.2,RHN - SAT
+2026-12-08T08:00,San Fernando,LUJAN,2.09,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T08:08,San Fernando,LUJAN,2.1,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:09,San Fernando,LUJAN,2.1,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:10,Buenos Aires,RIODELAPLATA,2.06,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:15,Buenos Aires,RIODELAPLATA,2.15,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:15,San Fernando,LUJAN,2.11,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:19,San Fernando,LUJAN,2.11,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:25,Buenos Aires,RIODELAPLATA,2.05,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:29,San Fernando,LUJAN,2.1,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:30,Buenos Aires,RIODELAPLATA,2.02,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:30,San Fernando,LUJAN,2.09,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:38,San Fernando,LUJAN,2.08,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:39,San Fernando,LUJAN,2.08,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:40,Buenos Aires,RIODELAPLATA,2.04,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:45,Arroyo Carapachay,Arroyo Carapachay,2.96,,,red INA Delta y AMBA
+2026-12-08T08:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.14,,,red INA Delta y AMBA
+2026-12-08T08:45,Buenos Aires,RIODELAPLATA,2.05,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:45,Canal Seoane,Canal Seoane,2.95,,,red INA Delta y AMBA
+2026-12-08T08:45,INTA Delta,Paraná de las Palmas,2.52,,,red INA Delta y AMBA
+2026-12-08T08:45,San Fernando,LUJAN,2.07,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:49,San Fernando,LUJAN,2.07,3,3.5,escalas Prefectura Nacional
+2026-12-08T08:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T08:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T08:55,Buenos Aires,RIODELAPLATA,2.02,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T08:59,San Fernando,LUJAN,2.05,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T09:00,Buenos Aires,RIODELAPLATA,1.98,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.8,2,2.2,RHN - SAT
+2026-12-08T09:00,San Fernando,LUJAN,2.05,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T09:08,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:10,Buenos Aires,RIODELAPLATA,1.94,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:10,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:15,Buenos Aires,RIODELAPLATA,1.92,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:15,San Fernando,LUJAN,2.03,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:20,San Fernando,LUJAN,2.02,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:25,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:29,San Fernando,LUJAN,2.01,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T09:30,Buenos Aires,RIODELAPLATA,1.93,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:30,San Fernando,LUJAN,2.01,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:38,San Fernando,LUJAN,2.0,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:40,San Fernando,LUJAN,1.99,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:45,Arroyo Carapachay,Arroyo Carapachay,2.97,,,red INA Delta y AMBA
+2026-12-08T09:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.14,,,red INA Delta y AMBA
+2026-12-08T09:45,Buenos Aires,RIODELAPLATA,1.9,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:45,Canal Seoane,Canal Seoane,2.96,,,red INA Delta y AMBA
+2026-12-08T09:45,INTA Delta,Paraná de las Palmas,2.55,,,red INA Delta y AMBA
+2026-12-08T09:45,San Fernando,LUJAN,1.99,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:50,San Fernando,LUJAN,1.98,3,3.5,escalas Prefectura Nacional
+2026-12-08T09:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T09:55,Buenos Aires,RIODELAPLATA,1.88,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T09:59,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:00,Buenos Aires,RIODELAPLATA,1.87,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.83,2,2.2,RHN - SAT
+2026-12-08T10:00,San Fernando,LUJAN,1.95,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:08,San Fernando,LUJAN,1.93,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:10,Buenos Aires,RIODELAPLATA,1.84,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:10,San Fernando,LUJAN,1.93,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:15,Buenos Aires,RIODELAPLATA,1.83,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:15,San Fernando,LUJAN,1.92,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:19,San Fernando,LUJAN,1.91,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:25,Buenos Aires,RIODELAPLATA,1.79,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:29,San Fernando,LUJAN,1.89,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:30,Buenos Aires,RIODELAPLATA,1.82,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:30,San Fernando,LUJAN,1.88,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:38,San Fernando,LUJAN,1.86,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:39,San Fernando,LUJAN,1.86,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T10:40,Buenos Aires,RIODELAPLATA,1.78,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:45,Arroyo Carapachay,Arroyo Carapachay,2.96,,,red INA Delta y AMBA
+2026-12-08T10:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.14,,,red INA Delta y AMBA
+2026-12-08T10:45,Buenos Aires,RIODELAPLATA,1.78,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:45,Canal Seoane,Canal Seoane,2.97,,,red INA Delta y AMBA
+2026-12-08T10:45,INTA Delta,Paraná de las Palmas,2.53,,,red INA Delta y AMBA
+2026-12-08T10:45,San Fernando,LUJAN,1.85,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:49,San Fernando,LUJAN,1.83,3,3.5,escalas Prefectura Nacional
+2026-12-08T10:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T10:55,Buenos Aires,RIODELAPLATA,1.77,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T10:59,San Fernando,LUJAN,1.81,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:00,Buenos Aires,RIODELAPLATA,1.73,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:00,Paraná Las Palmas - Zárate,Paraná de las Palmas,1.83,2,2.2,RHN - SAT
+2026-12-08T11:00,San Fernando,LUJAN,1.81,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.78,,,red INA Delta y AMBA
+2026-12-08T11:08,San Fernando,LUJAN,1.79,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:10,Buenos Aires,RIODELAPLATA,1.71,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:10,San Fernando,LUJAN,1.78,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:15,Buenos Aires,RIODELAPLATA,1.7,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:15,San Fernando,LUJAN,1.77,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:19,San Fernando,LUJAN,1.76,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:25,Buenos Aires,RIODELAPLATA,1.66,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:29,San Fernando,LUJAN,1.74,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:30,Buenos Aires,RIODELAPLATA,1.66,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:30,San Fernando,LUJAN,1.74,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:38,San Fernando,LUJAN,1.72,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:39,San Fernando,LUJAN,1.72,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:40,Buenos Aires,RIODELAPLATA,1.6,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:45,Arroyo Carapachay,Arroyo Carapachay,2.94,,,red INA Delta y AMBA
+2026-12-08T11:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.14,,,red INA Delta y AMBA
+2026-12-08T11:45,Buenos Aires,RIODELAPLATA,1.6,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:45,Canal Seoane,Canal Seoane,2.95,,,red INA Delta y AMBA
+2026-12-08T11:45,INTA Delta,Paraná de las Palmas,2.5,,,red INA Delta y AMBA
+2026-12-08T11:45,San Fernando,LUJAN,1.71,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:49,San Fernando,LUJAN,1.7,3,3.5,escalas Prefectura Nacional
+2026-12-08T11:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T11:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T11:55,Buenos Aires,RIODELAPLATA,1.57,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T11:59,San Fernando,LUJAN,1.68,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T12:00,Buenos Aires,RIODELAPLATA,1.57,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T12:00,San Fernando,LUJAN,1.68,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:05,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T12:08,San Fernando,LUJAN,1.66,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:09,San Fernando,LUJAN,1.66,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:10,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T12:10,Buenos Aires,RIODELAPLATA,1.52,3.3,3.9,escalas Prefectura Nacional
+2026-12-08T12:15,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:15,San Fernando,LUJAN,1.64,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:20,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T12:20,San Fernando,LUJAN,1.63,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:25,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.77,,,red INA Delta y AMBA
+2026-12-08T12:29,San Fernando,LUJAN,1.61,3,3.5,escalas Prefectura Nacional
+2026-12-08T12:30,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:35,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:40,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:45,Arroyo Carapachay,Arroyo Carapachay,2.91,,,red INA Delta y AMBA
+2026-12-08T12:45,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:45,Arroyo San Francisco,Cuenca Sarandí-Santo Domingo,2.15,,,red INA Delta y AMBA
+2026-12-08T12:45,Canal Seoane,Canal Seoane,2.91,,,red INA Delta y AMBA
+2026-12-08T12:45,INTA Delta,Paraná de las Palmas,2.43,,,red INA Delta y AMBA
+2026-12-08T12:50,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T12:55,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
+2026-12-08T13:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.76,,,red INA Delta y AMBA
