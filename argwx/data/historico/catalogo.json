@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:51:53Z",
+ "generated_at": "2026-12-11T10:23:49Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -8,10 +8,10 @@
    ],
    "descripcion": "Lluvia diaria observada por el reanálisis ERA5 en un punto por sección electoral, desde 1981.",
    "fuente": "ERA5 · Copernicus Climate Change Service / ECMWF, vía Open-Meteo (CC BY 4.0)",
-   "registros": 16804,
+   "registros": 16805,
    "desde": "1980-12-01",
-   "hasta": "2026-12-03",
-   "bytes": 749864
+   "hasta": "2026-12-04",
+   "bytes": 749908
   },
   {
    "tabla": "verificacion_modelos.csv",
@@ -20,10 +20,10 @@
    ],
    "descripcion": "Lluvia diaria pronosticada por cada modelo con 1, 2 y 3 días de anticipación, y la observada (ERA5).",
    "fuente": "Corridas anteriores de los modelos vía Open-Meteo (CC BY 4.0); observación ERA5",
-   "registros": 10464,
+   "registros": 10488,
    "desde": "2025-09-30",
-   "hasta": "2026-12-09",
-   "bytes": 678731
+   "hasta": "2026-12-10",
+   "bytes": 680314
   },
   {
    "tabla": "alertas_smn.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 17899,
+   "registros": 18272,
    "desde": "2026-10-05",
-   "hasta": "2026-12-10",
-   "bytes": 1631286
+   "hasta": "2026-12-11",
+   "bytes": 1665286
   },
   {
    "tabla": "climatologia_lluvia.json",
