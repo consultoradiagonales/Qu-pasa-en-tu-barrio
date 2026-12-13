@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:56:22Z",
+ "generated_at": "2026-12-13T08:41:43Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -8,10 +8,10 @@
    ],
    "descripcion": "Lluvia diaria observada por el reanálisis ERA5 en un punto por sección electoral, desde 1981.",
    "fuente": "ERA5 · Copernicus Climate Change Service / ECMWF, vía Open-Meteo (CC BY 4.0)",
-   "registros": 16806,
+   "registros": 16807,
    "desde": "1980-12-01",
-   "hasta": "2026-12-05",
-   "bytes": 749952
+   "hasta": "2026-12-06",
+   "bytes": 749996
   },
   {
    "tabla": "verificacion_modelos.csv",
@@ -20,10 +20,10 @@
    ],
    "descripcion": "Lluvia diaria pronosticada por cada modelo con 1, 2 y 3 días de anticipación, y la observada (ERA5).",
    "fuente": "Corridas anteriores de los modelos vía Open-Meteo (CC BY 4.0); observación ERA5",
-   "registros": 10512,
+   "registros": 10536,
    "desde": "2025-09-30",
-   "hasta": "2026-12-11",
-   "bytes": 681873
+   "hasta": "2026-12-12",
+   "bytes": 683458
   },
   {
    "tabla": "alertas_smn.csv",
@@ -32,10 +32,10 @@
    ],
    "descripcion": "Alertas oficiales del SMN leídas en cada actualización (fenómeno, nivel, vigencia, zonas).",
    "fuente": "Servicio Meteorológico Nacional, API CAP oficial",
-   "registros": 1457,
+   "registros": 1514,
    "desde": "2026-11-04",
    "hasta": "2026-12-14",
-   "bytes": 175597
+   "bytes": 182343
   },
   {
    "tabla": "smn_horarios_*.csv",
@@ -58,10 +58,10 @@
    ],
    "descripcion": "Lo que pronosticó ConDi para cada partido, una vez por día, para verificarlo después.",
    "fuente": "ConDi · ARGWX (consenso de 9 modelos)",
-   "registros": 14580,
+   "registros": 14985,
    "desde": "2026-11-04",
-   "hasta": "2026-12-12",
-   "bytes": 1175281
+   "hasta": "2026-12-13",
+   "bytes": 1208570
   },
   {
    "tabla": "rios_observados_*.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 19168,
+   "registros": 19508,
    "desde": "2026-10-05",
-   "hasta": "2026-12-12",
-   "bytes": 1745824
+   "hasta": "2026-12-13",
+   "bytes": 1776364
   },
   {
    "tabla": "climatologia_lluvia.json",
