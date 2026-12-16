@@ -1581,3 +1581,7 @@ visto,desde,hasta,fenomeno,nivel,titulo,provincias,partidos_pba
 2026-12-16T06:39:45Z,2026-12-17T00:00:00Z,2026-12-17T05:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
 2026-12-16T06:39:45Z,2026-12-17T00:00:00Z,2026-12-17T05:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Adolfo Alsina|Daireaux|Guaminí|Pellegrini|Salliqueló|Trenque Lauquen|Tres Lomas
 2026-12-16T06:39:45Z,2026-12-17T00:00:00Z,2026-12-17T05:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Río Negro,Bahía Blanca|Coronel Pringles|Coronel Suárez|Patagones|Puan|Saavedra|Tornquist|Villarino
+2026-12-16T18:02:10Z,2026-12-17T12:00:00Z,2026-12-18T05:59:59Z,lluvia,YELLOW,Lluvias,Neuquén|Río Negro,
+2026-12-16T18:02:10Z,2026-12-16T12:18:51Z,2026-12-16T23:59:59Z,lluvia,YELLOW,Lluvias,Santa Cruz,
+2026-12-16T18:02:10Z,2026-12-18T12:00:00Z,2026-12-18T17:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Córdoba|Santa Fe,
+2026-12-16T18:02:10Z,2026-12-18T12:00:00Z,2026-12-18T17:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|San Luis,
