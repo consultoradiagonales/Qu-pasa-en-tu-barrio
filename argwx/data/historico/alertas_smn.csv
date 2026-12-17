@@ -1630,3 +1630,17 @@ visto,desde,hasta,fenomeno,nivel,titulo,provincias,partidos_pba
 2026-12-17T00:14:24Z,2026-12-18T06:00:00Z,2026-12-18T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Baradero|Ramallo|San Nicolás|San Pedro
 2026-12-17T00:14:24Z,2026-12-17T18:00:00Z,2026-12-17T23:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
 2026-12-17T05:59:21Z,2026-12-17T07:58:00Z,2026-12-17T09:58:00Z,granizo,ORANGE,"AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",,
+2026-12-17T13:17:44Z,2026-12-17T18:00:00Z,2026-12-18T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Arrecifes|Capitán Sarmiento|Carmen de Areco|Chacabuco|Colón|General Arenales|General Pinto|Junín|Leandro N. Alem|Lincoln|Pergamino|Rojas|Salto
+2026-12-17T13:17:44Z,2026-12-18T00:00:00Z,2026-12-18T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Ciudad Autónoma de Buenos Aires,Almirante Brown|Avellaneda|Berazategui|Florencio Varela|Lanús|Lomas de Zamora|Presidente Perón|Quilmes
+2026-12-17T13:17:44Z,2026-12-18T00:00:00Z,2026-12-18T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Entre Ríos,Campana|Exaltación de la Cruz|San Antonio de Areco|Zárate
+2026-12-17T13:17:44Z,2026-12-17T12:30:11Z,2026-12-17T23:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|La Pampa,
+2026-12-17T13:17:44Z,2026-12-19T18:00:00Z,2026-12-19T23:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|La Pampa,
+2026-12-17T13:17:44Z,2026-12-17T12:30:11Z,2026-12-17T17:59:59Z,tormenta,YELLOW,Tormentas,La Pampa,
+2026-12-17T13:17:44Z,2026-12-17T12:30:11Z,2026-12-17T17:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
+2026-12-17T13:17:44Z,2026-12-19T00:00:00Z,2026-12-19T05:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes|Santa Fe,
+2026-12-17T13:17:44Z,2026-12-19T00:00:00Z,2026-12-19T05:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes,
+2026-12-17T13:17:44Z,2026-12-19T00:00:00Z,2026-12-19T05:59:59Z,tormenta,YELLOW,Tormentas,Corrientes,
+2026-12-17T13:17:44Z,2026-12-18T18:00:00Z,2026-12-18T23:59:59Z,tormenta,YELLOW,Tormentas,Salta|Santiago del Estero|Tucumán,
+2026-12-17T13:17:44Z,2026-12-18T12:00:00Z,2026-12-18T17:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes,
+2026-12-17T13:17:44Z,2026-12-18T12:00:00Z,2026-12-18T17:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes|Santa Fe,
+2026-12-17T13:17:44Z,2026-12-18T06:00:00Z,2026-12-18T23:59:59Z,tormenta,YELLOW,Tormentas,Santa Fe,
