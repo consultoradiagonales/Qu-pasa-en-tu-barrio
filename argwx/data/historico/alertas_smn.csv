@@ -1839,3 +1839,53 @@ visto,desde,hasta,fenomeno,nivel,titulo,provincias,partidos_pba
 2026-12-19T21:26:21Z,2026-12-20T00:09:00Z,2026-12-20T01:09:00Z,granizo,ORANGE,AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO,Córdoba,
 2026-12-19T21:26:21Z,2026-12-19T22:40:00Z,2026-12-20T00:40:00Z,granizo,ORANGE,AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO,Buenos Aires,Coronel Rosales|Monte Hermoso|Villarino
 2026-12-19T21:26:21Z,2026-12-19T22:33:00Z,2026-12-20T00:33:00Z,granizo,ORANGE,AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO,La Pampa,
+2026-12-20T01:04:47Z,2026-12-20T02:38:00Z,2026-12-20T04:38:00Z,granizo,ORANGE,"AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",Mendoza|San Luis,
+2026-12-20T01:04:47Z,2026-12-20T02:09:00Z,2026-12-20T04:09:00Z,granizo,ORANGE,AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO,Buenos Aires,General Alvarado|Lobería|Necochea
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,ORANGE,Tormentas,Buenos Aires|La Pampa,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,ORANGE,Tormentas,Córdoba,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,ORANGE,Tormentas,La Pampa,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,La Pampa,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|La Pampa,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|San Luis,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Florentino Ameghino|General Villegas|Rivadavia
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Arrecifes|Capitán Sarmiento|Carmen de Areco|Chacabuco|Colón|General Arenales|General Pinto|Junín|Leandro N. Alem|Lincoln|Pergamino|Rojas|Salto
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,La Pampa|Neuquén|Río Negro,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Adolfo Alsina|Daireaux|Guaminí|Pellegrini|Salliqueló|Trenque Lauquen|Tres Lomas
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|San Luis,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|La Pampa,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T05:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Río Negro,Bahía Blanca|Coronel Pringles|Coronel Suárez|Patagones|Puan|Saavedra|Tornquist|Villarino
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Río Negro,Bahía Blanca|Coronel Pringles|Coronel Suárez|Patagones|Puan|Saavedra|Tornquist|Villarino
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Lobería|Tandil
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Corrientes|Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Entre Ríos,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Baradero|Ramallo|San Nicolás|San Pedro
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Baradero|Ramallo|San Nicolás|San Pedro
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Córdoba,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Entre Ríos,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,General Alvear|General Belgrano|General Paz|Las Flores|Lobos|Monte|Navarro|Roque Pérez|Saladillo
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Corrientes,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Misiones,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Corrientes|Misiones,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T18:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Lobería|Necochea|San Cayetano|Tres Arroyos
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T17:59:59Z,tormenta,YELLOW,Tormentas,Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T17:59:59Z,tormenta,YELLOW,Tormentas,Corrientes|Entre Ríos|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-22T00:00:00Z,2026-12-22T17:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-22T12:00:00Z,2026-12-22T17:59:59Z,tormenta,YELLOW,Tormentas,Corrientes|Entre Ríos,
+2026-12-20T01:04:47Z,2026-12-21T00:00:00Z,2026-12-21T11:59:59Z,tormenta,YELLOW,Tormentas,Jujuy|Salta,
+2026-12-20T01:04:47Z,2026-12-21T18:00:00Z,2026-12-22T17:59:59Z,tormenta,YELLOW,Tormentas,Córdoba|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-21T12:00:00Z,2026-12-22T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires,Lobería|Tandil
+2026-12-20T01:04:47Z,2026-12-20T12:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes,
+2026-12-20T01:04:47Z,2026-12-20T12:00:00Z,2026-12-20T23:59:59Z,tormenta,YELLOW,Tormentas,Chaco|Corrientes|Santa Fe,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T17:59:59Z,tormenta,YELLOW,Tormentas,Corrientes|Entre Ríos,
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T17:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Ciudad Autónoma de Buenos Aires,
+2026-12-20T01:04:47Z,2026-12-20T00:31:13Z,2026-12-20T11:59:59Z,tormenta,YELLOW,Tormentas,Buenos Aires|Santa Fe,Arrecifes|Capitán Sarmiento|Carmen de Areco|Chacabuco|Colón|General Arenales|General Pinto|Junín|Leandro N. Alem|Lincoln|Pergamino|Rojas|Salto
+2026-12-20T01:04:47Z,2026-12-20T06:00:00Z,2026-12-20T17:59:59Z,tormenta,YELLOW,Tormentas,Entre Ríos,
