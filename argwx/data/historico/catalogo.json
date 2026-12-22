@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:08:13Z",
+ "generated_at": "2026-12-22T01:33:43Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 25693,
+   "registros": 25897,
    "desde": "2026-10-05",
-   "hasta": "2026-12-21",
-   "bytes": 2338431
+   "hasta": "2026-12-22",
+   "bytes": 2357102
   },
   {
    "tabla": "climatologia_lluvia.json",
