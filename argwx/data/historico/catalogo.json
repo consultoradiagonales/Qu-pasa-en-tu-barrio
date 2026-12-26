@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:08:09Z",
+ "generated_at": "2026-12-26T06:02:33Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -8,10 +8,10 @@
    ],
    "descripcion": "Lluvia diaria observada por el reanálisis ERA5 en un punto por sección electoral, desde 1981.",
    "fuente": "ERA5 · Copernicus Climate Change Service / ECMWF, vía Open-Meteo (CC BY 4.0)",
-   "registros": 16819,
+   "registros": 16820,
    "desde": "1980-12-01",
-   "hasta": "2026-12-18",
-   "bytes": 750539
+   "hasta": "2026-12-19",
+   "bytes": 750583
   },
   {
    "tabla": "verificacion_modelos.csv",
@@ -20,10 +20,10 @@
    ],
    "descripcion": "Lluvia diaria pronosticada por cada modelo con 1, 2 y 3 días de anticipación, y la observada (ERA5).",
    "fuente": "Corridas anteriores de los modelos vía Open-Meteo (CC BY 4.0); observación ERA5",
-   "registros": 10824,
+   "registros": 10848,
    "desde": "2025-09-30",
-   "hasta": "2026-12-24",
-   "bytes": 702631
+   "hasta": "2026-12-25",
+   "bytes": 704264
   },
   {
    "tabla": "alertas_smn.csv",
@@ -32,10 +32,10 @@
    ],
    "descripcion": "Alertas oficiales del SMN leídas en cada actualización (fenómeno, nivel, vigencia, zonas).",
    "fuente": "Servicio Meteorológico Nacional, API CAP oficial",
-   "registros": 2462,
+   "registros": 2515,
    "desde": "2026-11-04",
    "hasta": "2026-12-28",
-   "bytes": 302010
+   "bytes": 308378
   },
   {
    "tabla": "smn_horarios_*.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 29127,
+   "registros": 29255,
    "desde": "2026-10-05",
-   "hasta": "2026-12-25",
-   "bytes": 2648476
+   "hasta": "2026-12-26",
+   "bytes": 2660270
   },
   {
    "tabla": "climatologia_lluvia.json",
@@ -99,7 +99,7 @@
    "registros": null,
    "desde": null,
    "hasta": null,
-   "bytes": 21425
+   "bytes": 21427
   }
  ],
  "nota": "Datos de uso público. ERA5 es un reanálisis (no un pluviómetro): sirve de referencia común para comparar modelos. Las tablas que se acumulan (alertas, horarios, pronósticos) crecen con cada actualización desde el 4/11/2026."
