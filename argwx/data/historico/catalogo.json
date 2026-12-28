@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:48:11Z",
+ "generated_at": "2026-12-28T01:17:52Z",
  "tablas": [
   {
    "tabla": "lluvia_era5_diaria.csv",
@@ -32,10 +32,10 @@
    ],
    "descripcion": "Alertas oficiales del SMN leídas en cada actualización (fenómeno, nivel, vigencia, zonas).",
    "fuente": "Servicio Meteorológico Nacional, API CAP oficial",
-   "registros": 2585,
+   "registros": 2617,
    "desde": "2026-11-04",
-   "hasta": "2026-12-29",
-   "bytes": 316441
+   "hasta": "2026-12-30",
+   "bytes": 320027
   },
   {
    "tabla": "smn_horarios_*.csv",
@@ -58,10 +58,10 @@
    ],
    "descripcion": "Lo que pronosticó ConDi para cada partido, una vez por día, para verificarlo después.",
    "fuente": "ConDi · ARGWX (consenso de 9 modelos)",
-   "registros": 18630,
+   "registros": 19035,
    "desde": "2026-11-04",
-   "hasta": "2026-12-27",
-   "bytes": 1510710
+   "hasta": "2026-12-28",
+   "bytes": 1543501
   },
   {
    "tabla": "rios_observados_*.csv",
@@ -72,10 +72,10 @@
    ],
    "descripcion": "Alturas de los ríos observadas en escalas de la provincia, con los niveles oficiales de alerta y evacuación.",
    "fuente": "Prefectura Naval Argentina y Red Hidrológica Nacional, vía API pública del INA",
-   "registros": 30686,
+   "registros": 30870,
    "desde": "2026-10-05",
-   "hasta": "2026-12-27",
-   "bytes": 2789101
+   "hasta": "2026-12-28",
+   "bytes": 2806254
   },
   {
    "tabla": "climatologia_lluvia.json",
