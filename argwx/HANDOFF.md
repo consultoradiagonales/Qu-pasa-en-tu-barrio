@@ -7,7 +7,7 @@ Este documento separa lo **verificado** (probado con datos reales) de lo **pendi
 
 ## 1. Qué es y en qué estado está
 
-MVP de un motor meteorológico para la **Cámara de Diputados de la Provincia de Buenos Aires**, que después se
+MVP de un motor meteorológico para la **Provincia de Buenos Aires**, que después se
 integra a ConDi. Hace cuatro cosas:
 
 - Alertas por consenso de 9 modelos en los 135 partidos.
