@@ -1,0 +1,9 @@
+fecha,estacion,rio,altura_m,alerta_m,evacuacion_m,red
+2027-01-01T00:00,Arroyo Las Piedras - Rep. del Líbano,Cuenca Sarandí-Santo Domingo,1.79,,,red INA Delta y AMBA
+2027-01-01T00:00,Buenos Aires,RIODELAPLATA,0.78,3.3,3.9,escalas Prefectura Nacional
+2027-01-01T00:00,San Fernando,LUJAN,0.99,3,3.5,escalas Prefectura Nacional
+2027-01-01T00:09,San Fernando,LUJAN,0.98,3,3.5,escalas Prefectura Nacional
+2027-01-01T00:15,Buenos Aires,RIODELAPLATA,0.79,3.3,3.9,escalas Prefectura Nacional
+2027-01-01T00:15,San Fernando,LUJAN,0.98,3,3.5,escalas Prefectura Nacional
+2027-01-01T00:19,San Fernando,LUJAN,0.97,3,3.5,escalas Prefectura Nacional
+2027-01-01T00:29,San Fernando,LUJAN,0.96,3,3.5,escalas Prefectura Nacional
